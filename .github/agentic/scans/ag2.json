@@ -8,7 +8,7 @@
   "repo": {
     "url": "file:///home/runner/work/a2a-samples/a2a-samples/samples/python/agents/ag2",
     "commit": "0000000",
-    "scanned_at": "2026-12-24T13:50:24.044466+00:00",
+    "scanned_at": "2026-12-25T13:43:52.243652+00:00",
     "languages": [
       "python"
     ]
@@ -31,7 +31,7 @@
       "evidence": [
         {
           "type": "symbol",
-          "file": "fastapi_codegen_a2a_client.py",
+          "file": "cli_codegen_a2a_client.py",
           "line": 3,
           "symbol": "ConversableAgent",
           "rule_id": "autogen/react_loop",
@@ -39,7 +39,7 @@
         },
         {
           "type": "symbol",
-          "file": "fastapi_codegen_a2a_client.py",
+          "file": "cli_codegen_a2a_client.py",
           "line": 14,
           "symbol": "ConversableAgent",
           "rule_id": "autogen/react_loop",
@@ -63,7 +63,7 @@
         },
         {
           "type": "symbol",
-          "file": "cli_codegen_a2a_client.py",
+          "file": "fastapi_codegen_a2a_client.py",
           "line": 3,
           "symbol": "ConversableAgent",
           "rule_id": "autogen/react_loop",
