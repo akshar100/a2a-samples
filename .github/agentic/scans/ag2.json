@@ -8,7 +8,7 @@
   "repo": {
     "url": "file:///home/runner/work/a2a-samples/a2a-samples/samples/python/agents/ag2",
     "commit": "0000000",
-    "scanned_at": "2026-12-30T14:16:57.962898+00:00",
+    "scanned_at": "2026-12-31T14:29:34.527382+00:00",
     "languages": [
       "python"
     ]
@@ -31,22 +31,6 @@
       "evidence": [
         {
           "type": "symbol",
-          "file": "fastapi_codegen_a2a_client.py",
-          "line": 3,
-          "symbol": "ConversableAgent",
-          "rule_id": "autogen/react_loop",
-          "excerpt": "from autogen import ConversableAgent, LLMConfig"
-        },
-        {
-          "type": "symbol",
-          "file": "fastapi_codegen_a2a_client.py",
-          "line": 14,
-          "symbol": "ConversableAgent",
-          "rule_id": "autogen/react_loop",
-          "excerpt": "codegen_agent = ConversableAgent("
-        },
-        {
-          "type": "symbol",
           "file": "a2a_python_reviewer.py",
           "line": 6,
           "symbol": "ConversableAgent",
@@ -60,6 +44,22 @@
           "symbol": "ConversableAgent",
           "rule_id": "autogen/react_loop",
           "excerpt": "reviewer_agent = ConversableAgent("
+        },
+        {
+          "type": "symbol",
+          "file": "fastapi_codegen_a2a_client.py",
+          "line": 3,
+          "symbol": "ConversableAgent",
+          "rule_id": "autogen/react_loop",
+          "excerpt": "from autogen import ConversableAgent, LLMConfig"
+        },
+        {
+          "type": "symbol",
+          "file": "fastapi_codegen_a2a_client.py",
+          "line": 14,
+          "symbol": "ConversableAgent",
+          "rule_id": "autogen/react_loop",
+          "excerpt": "codegen_agent = ConversableAgent("
         },
         {
           "type": "symbol",
